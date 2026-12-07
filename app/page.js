@@ -194,13 +194,13 @@ export default function Home() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 28 }}>
             <div className="lp2-uicard">
               <Image
-                src="/ui-highlights.png"
-                alt="GMRL highlight reels: PRs, Leg Day, Chest"
-                width={1284}
-                height={330}
+                src="/ui-home.png"
+                alt="GMRL home feed with tagged clips and a PR trophy"
+                width={1206}
+                height={1000}
                 style={{ width: '100%', height: 'auto', display: 'block' }}
               />
-              <div className="lp2-uicard-label">Real screenshot · Highlights</div>
+              <div className="lp2-uicard-label">Real screenshot · Home</div>
             </div>
             <div className="lp2-uicard" style={{ transform: 'rotate(-1.5deg)' }}>
               <Image
@@ -248,7 +248,7 @@ export default function Home() {
             </div>
           </div>
           <div style={{ position: 'relative', display: 'flex', justifyContent: 'center' }}>
-            <Phone src="/screenshot-login.png" tilt={-5} width={280} />
+            <Phone src="/shot-player.jpg" tilt={-5} width={280} />
             <Image
               src="/mascot-onboarding.png"
               alt=""
