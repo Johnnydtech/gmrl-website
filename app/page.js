@@ -111,7 +111,7 @@ export default function Home() {
 
           {/* phone overlapping the headline */}
           <div className="lp2-hero-phone lp-rise lp-d3">
-            <Phone src="/shot-tap.png" tilt={5} width={310} priority />
+            <Phone src="/shot-tap2.png" tilt={5} width={310} priority />
             <Image
               src="/mascot-pr.png"
               alt=""
@@ -191,15 +191,27 @@ export default function Home() {
               ))}
             </div>
           </div>
-          <div className="lp2-uicard">
-            <Image
-              src="/ui-highlights.png"
-              alt="GMRL highlight reels: PRs, Leg Day, Chest"
-              width={1284}
-              height={330}
-              style={{ width: '100%', height: 'auto', display: 'block' }}
-            />
-            <div className="lp2-uicard-label">Real screenshot · Highlights</div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 28 }}>
+            <div className="lp2-uicard">
+              <Image
+                src="/ui-highlights.png"
+                alt="GMRL highlight reels: PRs, Leg Day, Chest"
+                width={1284}
+                height={330}
+                style={{ width: '100%', height: 'auto', display: 'block' }}
+              />
+              <div className="lp2-uicard-label">Real screenshot · Highlights</div>
+            </div>
+            <div className="lp2-uicard" style={{ transform: 'rotate(-1.5deg)' }}>
+              <Image
+                src="/ui-crew.png"
+                alt="GMRL crew list with the GMRL Mascot"
+                width={1206}
+                height={740}
+                style={{ width: '100%', height: 'auto', display: 'block' }}
+              />
+              <div className="lp2-uicard-label">Real screenshot · Your Crew</div>
+            </div>
           </div>
         </div>
       </section>
